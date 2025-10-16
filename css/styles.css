@@ -1,0 +1,169 @@
+/* General styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #fff;
+}
+
+h1, h2, h3 {
+  color: #b30000; /* Samburu red */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 1. HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 40px;
+}
+
+header .logo img {
+  height: 50px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #b30000;
+}
+
+/* 2. HERO SECTION */
+.hero {
+  background-image: url('../images/samburu-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  color: rgb(236, 9, 9);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero-buttons .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background-color: #b30000;
+  color: #fff;
+}
+
+.btn.secondary {
+  background-color: #fff;
+  color: #b30000;
+}
+
+/* 3. BODY SECTIONS */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+/* Leadership */
+.leaders {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.leader-card {
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+.leader-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Services */
+.services .service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-left: 5px solid #b30000;
+  text-align: left;
+}
+
+/* Projects */
+.projects .project-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-card {
+  background-color: #eaf4ff;
+  border: 1px solid #b30000;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+}
+
+/* 4. FOOTER */
+footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.contact-info, .social-media, .location-map {
+  flex: 1;
+  margin: 10px;
+}
+
+.social-media ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-media li a {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+}
